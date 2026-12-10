@@ -2,8 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-together
-  version: "0.63.1"
-  python_min: "3.10"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,9 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_together-${{ version }}.tar.gz
-  sha256: aed18ff63d02bc1401066d6d8730e44281ab99a37cafcd1da9f26eaede73a078
-  patches:
-    - 0001-remove-runtime-together-dependency.patch
+  sha256: d048eabda65e1b4afe9e6f4b97675b2c967041feb6ca9ed4cf7b676627899c90
 
 build:
   number: 0
@@ -29,7 +26,7 @@ requirements:
     - python >=${{ python_min }}
     - opentelemetry-api >=1.38.0,<2.0.0
     - opentelemetry-instrumentation >=0.59b0
-    - opentelemetry-semantic-conventions >=0.59b0
+    - opentelemetry-semantic-conventions >=0.63b1
     - opentelemetry-semantic-conventions-ai >=0.5.1,<0.6.0
 
 tests:
